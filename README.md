@@ -1,19 +1,19 @@
 # Tyler Windes
 
-**Technical Consultant | Business Systems, Automation & Data**
+**Business Systems Analyst | Technical Implementation Consultant**
 
-I turn business needs into working tools and practical workflows. I develop and maintain Python and PowerShell systems, configure APIs, troubleshoot failures and validate results. My consulting connects technical judgment with customer needs, operating constraints and useful delivery.
+I turn user requirements into testable rules and workflows. At Amkha Seed, I designed the [storefront rules](https://tyler-windes.com/work/storefront-rules/) to prevent restricted purchases by destination. In independent consulting, I delivered a search tool ([document search case](https://tyler-windes.com/work/delivering-search/)) that users still use. I turned hard-to-find records into indexing rules and checked the revised searches against known documents.
 
 **Portfolio:** [tyler-windes.com](https://tyler-windes.com/)
 
 ## Consulting and delivered work
 
-- **Document categorization and search:** designed and implemented a workflow with a rich searchable index, connecting organization rules with how users find and use information. The tool remains in use.
+- **Document categorization and search:** designed and delivered a searchable index around the records users needed to retrieve. The tool remains in use.
 - **Photography application:** designed and implemented OCR, content and quality ranking, tagging and manual overrides. Separate index/workbook reconciliation supports controlled, reversible updates. The application remains in use.
-- **AI backend guidance:** advised a mobile-app developer on backend design, model selection, memory use and API configuration, contributing to an app the developer completed and released.
+- **AI backend guidance:** advised a developer on AI providers and models, retained context and how changing API inputs could help users refine results in the interface. The developer built and released the app.
 - **Coordinated AI workflows:** design and operate analysis, document-processing and technical-delivery workflows with clear responsibilities, traceable handoffs and human review.
 
-I also built and operated Amkha Seed, managing customer and vendor workflows, inventory, fulfillment and all business finances. That operating responsibility shapes how I define requirements, resolve exceptions and carry technical work through delivery.
+I ran Amkha Seed from sourcing through fulfillment. I managed SEO and affiliates and used market research and sales to choose product placement and promotions. At Sears I ranked first in regional appliance sales for several years and managed associates. At Cintas I helped users and purchasing decision-makers compare first-aid supplies, protective equipment and recurring replenishment options.
 
 ## Public case studies
 
